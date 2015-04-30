@@ -5,4 +5,6 @@
 > There is an automatic ARIMA algorithm in R package.
 > By running auto.arima() function in forecast package, we can fit the best ARIMA model.
 > However, I found that auto.arima was not always the best model because sometimes its estimates of parameters were not significant, which suggested that we could not use the model to fit the data. 
+
+> Therefore, I try other alternative methods to fit ARIMA model.
  
